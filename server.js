@@ -10,5 +10,6 @@ http.createServer((req, res) => {
 <title>TEST Lemonade</title>
 <h1>TEST Lemonade</h1>
 <form><label>Cups <input name="cups" type="number" min="1" value="${cups}"></label> <button>Work out</button></form>
-<p id="total">Total: $${(total(cups) / 100).toFixed(2)}</p>`);
+<p id="total">Total: $${(total(cups) / 100).toFixed(2)}</p>
+<p id="promo">Every 5th cup is free</p>`);
 }).listen(port, () => console.log(`Listening on ${port}`));
