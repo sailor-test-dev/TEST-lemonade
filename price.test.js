@@ -10,4 +10,5 @@ test("every 5th cup is free", () => {
   assert.equal(total(4), 1000);
   assert.equal(total(5), 1000);
   assert.equal(total(10), 2000);
+  assert.equal(total(11), 2250);
 });
